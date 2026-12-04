@@ -7,6 +7,10 @@
 
 **SecureWave has NO INTERNET access**
 
+## ⭐ Support SecureWave
+
+If you find SecureWave useful or are interested in its continued development, please consider starring this repository. Your support helps increase its visibility and supports our effort to make SecureWave available through Obtainium's public app directory.
+
 
 **SecureWave is currently in beta testing and is under active development.** User feedback is greatly appreciated and will help guide future improvements. I welcome suggestions for new features, usability enhancements, performance improvements, and any bugs or issues encountered. Your input will help make SecureWave more secure, reliable, and user-friendly.
 >
